@@ -1,0 +1,12 @@
+{
+  "name": "agent-directives-codex-barebones",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Barebones Codex project with agent-directives installed",
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "node --test",
+    "lint": "npm run check"
+  },
+  "devDependencies": {}
+}
